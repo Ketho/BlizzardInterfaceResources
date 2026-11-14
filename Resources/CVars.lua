@@ -841,7 +841,7 @@ local CVars = {
 		["GamepadTabHostileTargetAction"] = {"1", 4, false, false, false, "Tab target hostiles on target action release"},
 		["GamePadTankTurnSpeed"] = {"0", 5, false, false, false, "If non-zero, character turns like a tank from GamePad movement"},
 		["GamepadTargetingAnalogDeadzone"] = {"0.600000", 4, false, false, false, "Magnitude of input the stick must receive for analog targeting to take effect (0.0-1.0)"},
-		["GamepadTargetingAnalogPullbackThreshold"] = {"0.100000", 4, false, false, false, "Magnitude difference at which analog targeting turns itself off (0.0-1.0)"},
+		["GamepadTargetingAnalogPullbackThreshold"] = {"0.150000", 4, false, false, false, "Magnitude difference at which analog targeting turns itself off (0.0-1.0)"},
 		["GamepadTargetingModifierVisualDelay"] = {"0.350000", 4, false, true, false, "The duration that the Targeting Modifier can be held before updating the UI. Releasing within this window will tab target."},
 		["GamePadTouchCursorAccel"] = {"1.000000", 5, false, false, false, "Cursor acceleration for touchpad control"},
 		["GamePadTouchCursorEnable"] = {"2", 5, false, false, false, "Enable cursor control with GamePad's touch pad (0=disable, 1=enable, 2=enable in mkb ui / disable in gamepad ui)"},
