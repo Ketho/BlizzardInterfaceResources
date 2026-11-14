@@ -1625,6 +1625,7 @@ Enum = {
 		Under30Percent = 7,
 		Under20Percent = 8,
 		Under10Percent = 9,
+		AlwaysOn = 10,
 	},
 	CombatAudioAlertSayIfTargetedType = {
 		None = 0,
@@ -2154,6 +2155,7 @@ Enum = {
 		TooManyCurrencies = 46,
 		TooManyItems = 47,
 		WrongVersion = 48,
+		ClassTrial = 49,
 	},
 	CraftingOrderSortType = {
 		ItemName = 0,
@@ -2996,6 +2998,7 @@ Enum = {
 		LossOfControl = 28,
 		SwingTimer = 29,
 		GamepadMainActionBar = 30,
+		GamepadInfoHud = 31,
 	},
 	EditModeTimerBarsSetting = {
 		Size = 0,
@@ -3305,10 +3308,11 @@ Enum = {
 		QueryRotation = 0x1000,
 		QueryAnimationProgress = 0x2000,
 		AddAnimations = 0x4000,
+		QueryTimerDuration = 0x8000,
 	},
 	ForeverExperiencePreset = {
 		Classic = 0,
-		Modern = 1,
+		Enhanced = 1,
 	},
 	FragmentID = {
 		MirrorState = 0,
@@ -3356,6 +3360,7 @@ Enum = {
 		FPathingDoor = 42,
 		FWorldStateListenerData = 43,
 		FMapObject = 44,
+		RemoteMirrorState = 45,
 		TagItem = 200,
 		TagContainer = 201,
 		TagAzeriteEmpoweredItem = 202,
@@ -3442,6 +3447,8 @@ Enum = {
 		RunesOfPower = 49,
 		HousingPetBeds = 50,
 		Reserved1 = 51,
+		Reserved2 = 52,
+		Reserved3 = 53,
 	},
 	GameMode = {
 		Standard = 1,
@@ -3572,7 +3579,7 @@ Enum = {
 		MailGameRule = 132,
 		ForcedMultiActionBarSetting = 133,
 		HideAllMultiActionBars = 135,
-		TimerunningAllowed = 137,
+		TimerunningSeason = 137,
 		MaxCharactersPerContentSet = 139,
 		MinUndeleteLevelRequired = 140,
 		DoesNotCountTowardAccountCharacterMax = 142,
@@ -3660,6 +3667,19 @@ Enum = {
 		UsableCollectionsDisabled = 256,
 		IgnoreAttackPowerFromWeaponDamage = 257,
 		AIGroupLeashesTogether = 259,
+		SendToWoWLabsTelemetryTarget = 260,
+		ForceCloseQuestChestsAfterTimeout = 262,
+		DisablePartyTimeoutNewLeader = 263,
+		CharacterSelectWarbandSceneID = 264,
+		PetScalingUseCreatureStatIfNoScalingRecord = 265,
+		MaxPartySizeOverride = 266,
+		SendOverflowMailForOverworldDrops = 267,
+		CharacterSelectMusicOverrideID = 268,
+		DisableRestedXP = 270,
+		SandboxHealScalingDisabled = 271,
+		MajorFactionsToastsDisabled = 272,
+		DisableMail = 273,
+		DisableTrading = 274,
 	},
 	GameRuleFlags = {
 		None = 0x0,
@@ -5783,6 +5803,7 @@ Enum = {
 	NamePartType = {
 		Firstname = 0,
 		Surname = 1,
+		Combined = 2,
 	},
 	NamePlateCastBarDisplay = {
 		None = 0,
@@ -6420,6 +6441,7 @@ Enum = {
 		TieredEntrance = 79,
 		PetUntrainer = 80,
 		RewardsShop = 81,
+		ReservedFuture = 82,
 	},
 	PlayerMentorshipApplicationResult = {
 		Success = 0,
@@ -7703,6 +7725,7 @@ Enum = {
 		Standard = 0,
 		LeftNpeArea = 1,
 		MaxLevel = 2,
+		SubscriptionPeriod = 3,
 	},
 	SummonReason = {
 		Spell = 0,
@@ -8593,6 +8616,7 @@ Enum = {
 		UseCenterForOriginY = 0x4,
 		UseCenterForOriginZ = 0x8,
 		AddDropShadowAtM2Feet = 0x10,
+		ShowFloatingProjectedTextures = 0x20,
 	},
 	UIModelSceneContext = {
 		None = -1,
@@ -10070,7 +10094,7 @@ NUM_LE_AUTHS = 2
 LE_AUTH_NONE = 1
 LE_AUTH_AUTHENTICATOR = 2
 
-NUM_LE_CHARACTER_UNDELETE_RESULTS = 8
+NUM_LE_CHARACTER_UNDELETE_RESULTS = 9
 LE_CHARACTER_UNDELETE_RESULT_OK = 1
 LE_CHARACTER_UNDELETE_RESULT_ERROR_COOLDOWN = 2
 LE_CHARACTER_UNDELETE_RESULT_ERROR_CHAR_CREATE = 3
@@ -10079,6 +10103,7 @@ LE_CHARACTER_UNDELETE_RESULT_ERROR_NAME_TAKEN_BY_THIS_ACCOUNT = 5
 LE_CHARACTER_UNDELETE_RESULT_ERROR_DRACTHYR_LEVEL_REQUIREMENT = 6
 LE_CHARACTER_UNDELETE_RESULT_ERROR_UNKNOWN = 7
 LE_CHARACTER_UNDELETE_RESULT_ERROR_NAME_TAKEN_BY_THIS_ACCOUNT_REGIONAL = 8
+LE_CHARACTER_UNDELETE_RESULT_ERROR_PVP_TEAMS_VIOLATION = 9
 
 NUM_LE_CHARACTER_UPGRADE_RESULTS = 13
 LE_CHARACTER_UPGRADE_RESULT_OK = 1

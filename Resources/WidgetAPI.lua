@@ -991,6 +991,7 @@ local WidgetAPI = {
 			"IsGeoReady",
 			"IsLoaded",
 			"IsPreferringModelCollisionBounds",
+			"IsShowingFloatingProjectedTextures",
 			"IsShown",
 			"IsSlotAllowed",
 			"IsSlotVisible",
@@ -1025,6 +1026,7 @@ local WidgetAPI = {
 			"SetScale",
 			"SetSheathed",
 			"SetSheathedCategory",
+			"SetShowFloatingProjectedTextures",
 			"SetShown",
 			"SetSpellVisualKit",
 			"SetUseCenterForOrigin",
@@ -1303,7 +1305,6 @@ local WidgetAPI = {
 			"SetUsingSoftCursor",
 			"SetZoom",
 			"UpdateBlips",
-			"UpdateMouseoverAtPoint",
 		},
 	},
 	MovieFrame = {

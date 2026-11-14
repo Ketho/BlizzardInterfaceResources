@@ -326,6 +326,7 @@ local Frames = {
 	"SideDressUpFrame",
 	"SmartNavigation",
 	"SmartNavigationDebug",
+	"SmartNavigationSecureHelper",
 	"SocialUIFrame",
 	"SoftCursor",
 	"SpellActivationOverlayFrame",
