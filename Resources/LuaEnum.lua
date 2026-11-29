@@ -402,6 +402,7 @@ Enum = {
 		FavoritesMaxed = 24,
 		ItemNotAvailable = 25,
 		ItemBoundToAccountUntilEquip = 26,
+		SelfFound = 27,
 	},
 	AuctionHouseExtraColumn = {
 		None = 0,
@@ -1216,8 +1217,7 @@ Enum = {
 		PublicParty = 3,
 		Communities = 4,
 		DiscordParty = 5,
-		DiscordGuild = 6,
-		DiscordSolo = 7,
+		DiscordSolo = 6,
 	},
 	ChatToxityFilterOptOut = {
 		FilterAll = 0,
@@ -3680,6 +3680,7 @@ Enum = {
 		MajorFactionsToastsDisabled = 272,
 		DisableMail = 273,
 		DisableTrading = 274,
+		DisallowPossesedHunterPetsFromGivingRewards = 275,
 	},
 	GameRuleFlags = {
 		None = 0x0,
@@ -5012,6 +5013,7 @@ Enum = {
 		BoeRare = 194,
 		BoeEpic = 195,
 		Placeholder_12_2 = 196,
+		Placeholder_12_2_2 = 197,
 	},
 	ItemDiscoverySource = {
 		Unknown = -1,
@@ -5530,6 +5532,11 @@ Enum = {
 	LeavePartyConfirmReason = {
 		QuestSync = 0,
 		RestrictedChallengeMode = 1,
+	},
+	LegacyRewardFlags = {
+		Milestone = 0x1,
+		Capstone = 0x2,
+		Hidden = 0x4,
 	},
 	LgVendorPurchaseSettlementState = {
 		Settled = 0,
@@ -6531,6 +6538,12 @@ Enum = {
 	ProceduralSpawnVolumeChunkFlags = {
 		None = 0x0,
 		AllSubChunksSet = 0x1,
+	},
+	ProductPriceFilterReason = {
+		Unfiltered = 0,
+		UnsupportedCurrency = 1,
+		NoPrice = 2,
+		RewardsCurrencyMismatch = 3,
 	},
 	ProfTraitPerkNodeFlags = {
 		UnlocksSubpath = 0x1,
@@ -8828,6 +8841,7 @@ Enum = {
 	UnitMaximumHealthMode = {
 		Default = 0,
 		WithAbsorbs = 1,
+		ExpandToFitAbsorbs = 2,
 	},
 	UnitMirrorPetFlags = {
 		Renameable = 0x1,
@@ -9786,6 +9800,7 @@ Constants = {
 	},
 	EncodingLimits = {
 		EncodingDecompressSizeLimit = 104857600,
+		EncodingDeserializeSizeLimit = 104857600,
 		EncodingStackSizeLimit = 100,
 	},
 	EncounterTimelineEventConstants = {
@@ -9896,6 +9911,9 @@ Constants = {
 		LEGACY_DEFAULT_CATEGORY_WARLOCK = 15584,
 		LEGACY_DEFAULT_CATEGORY_WARRIOR = 15585,
 		LEGACY_POINTS_TRAIT_CURRENCY_ID = 4225,
+		LEGACY_REWARD_GLOBAL_COLOR_ID = 296,
+		LEGACY_REWARD_MAX_LEGACY_POINTS = 90,
+		LEGACY_REWARD_TEXTURE_KIT_ID = 5578,
 		LEGACY_REWARD_TRACK_FACTION_ID = 2802,
 		LEGACY_TREE_ADVENTURE_ID = 1188,
 		LEGACY_TREE_ADVENTURE_TALENTED_NODE_ID = 110298,

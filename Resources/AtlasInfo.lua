@@ -175,9 +175,6 @@ local AtlasInfo = {
 		["timerunning-infographic-bullet"] = {24, 24, 0.00048828125, 0.01220703125, 0.5283203125, 0.5517578125, false, false},
 		["timerunning-infographic-rewards-talebound"] = {632, 670, 0.3974609375, 0.7060546875, 0.0009765625, 0.6552734375, false, false},
 	},
-	["8425294"] = { -- 8425294
-		["12PHShop_ManorPrefabHalloween_IHA01"] = {162, 162, 0.00390625, 0.63671875, 0.00390625, 0.63671875, false, false},
-	},
 	["interface/ garrison/dragonflightlandingpage"] = { -- 4723680
 		["dragonflight-landingpage-talentbutton-hover"] = {400, 476, 0.00048828125, 0.19580078125, 0.4677734375, 0.9326171875, false, false},
 		["dragonflight-landingpage-talentbutton"] = {400, 476, 0.00048828125, 0.19580078125, 0.0009765625, 0.4658203125, false, false},
@@ -18244,6 +18241,9 @@ local AtlasInfo = {
 	["interface/reforging/upgradeframehorizontal"] = { -- 3032440
 		["Upgrade-Bottom-Tile"] = {32, 10, 0.0, 1.0, 0.03125, 0.34375, true, false},
 		["Upgrade-Top-Tile"] = {32, 10, 0.0, 1.0, 0.40625, 0.71875, true, false},
+	},
+	["interface/roomhalloweenmanor/roomhalloweenmanor"] = { -- 8425294
+		["12PHShop_ManorPrefabHalloween_IHA01"] = {162, 162, 0.00390625, 0.63671875, 0.00390625, 0.63671875, false, false},
 	},
 	["interface/runecarving/runecarvingkyriansigilmask"] = { -- 4071453
 		["runecarving-kyrian-32x32-mask"] = {32, 32, 0.0, 1.0, 0.0, 1.0, false, false},
