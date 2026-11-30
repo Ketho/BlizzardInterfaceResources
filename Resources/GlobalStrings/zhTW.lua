@@ -4314,6 +4314,7 @@ COALESCED_REALM_TOOLTIP = "跨伺服器（*）\n可組隊、密語";
 COD = "C.O.D.";
 COD_AMOUNT = "付款取信郵件的金額";
 COD_CONFIRMATION = "收下這件物品將花費：";
+COD_DISABLED = "付款取信功能目前已停用。";
 COD_INSUFFICIENT_MONEY = "你沒有足夠的錢來支付付款取信郵件。";
 COD_PAYMENT = "付款取信郵件的費用：%s";
 COGWHEEL_GEM = "榫輪";

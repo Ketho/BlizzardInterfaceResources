@@ -4314,6 +4314,7 @@ COALESCED_REALM_TOOLTIP = "合并服务器 (*)\n队伍，密语";
 COD = "付款取信";
 COD_AMOUNT = "付款取信邮件的金额";
 COD_CONFIRMATION = "收下这件物品将花费：";
+COD_DISABLED = "付款取信功能暂时不可用。";
 COD_INSUFFICIENT_MONEY = "你没有足够的钱来支付付款取信邮件。";
 COD_PAYMENT = "付款取信邮件的费用：%s";
 COGWHEEL_GEM = "齿轮";

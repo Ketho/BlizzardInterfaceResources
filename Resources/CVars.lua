@@ -1387,7 +1387,6 @@ local CVars = {
 		["showErrors"] = {"1", 0, false, false, false, ""},
 		["showfootprintparticles"] = {"1", 1, false, false, false, "toggles rendering of footprint particles"},
 		["showHonorAsExperience"] = {"0", 4, false, true, false, "Show the honor bar as a regular experience bar in place of rep"},
-		["showInGameNavigation"] = {"0", 4, true, false, false, "0: Disable IGN, 1: Enable IGN (Default)."},
 		["showKeyring"] = {"0", 4, true, false, false, "Show the keyring button"},
 		["showLoadingScreenTips"] = {"1", 4, false, false, false, "Show loading screen tooltips"},
 		["showLootSpam"] = {"1", 4, true, false, false, "Whether to show full loot rolls in chat."},

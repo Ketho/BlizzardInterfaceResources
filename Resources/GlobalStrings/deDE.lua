@@ -4314,6 +4314,7 @@ COALESCED_REALM_TOOLTIP = "Überbrückter Realm (*)\nGruppenbildung, Flüstern";
 COD = "Nachnahme";
 COD_AMOUNT = "Nachnahmegebühr:";
 COD_CONFIRMATION = "Die Annahme dieses Gegenstands kostet:";
+COD_DISABLED = "Nachnahme ist aktuell deaktiviert.";
 COD_INSUFFICIENT_MONEY = "Nicht genug Geld für die Nachnahmegebühren.";
 COD_PAYMENT = "Nachnahmezahlung: %1$s";
 COGWHEEL_GEM = "Zahnrad";

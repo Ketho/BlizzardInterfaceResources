@@ -9661,6 +9661,7 @@ Constants = {
 	},
 	EncodingLimits = {
 		EncodingDecompressSizeLimit = 104857600,
+		EncodingDeserializeSizeLimit = 104857600,
 		EncodingStackSizeLimit = 100,
 	},
 	EncounterTimelineEventConstants = {

@@ -4314,6 +4314,7 @@ COALESCED_REALM_TOOLTIP = "Reino Coalescido (*)\nGrupo, Sussurro";
 COD = "A cobrar";
 COD_AMOUNT = "Valor a cobrar:";
 COD_CONFIRMATION = "Aceitar este item custará:";
+COD_DISABLED = "O pagamento na entrega está desativado no momento.";
 COD_INSUFFICIENT_MONEY = "Você não tem dinheiro suficiente para pagar o valor do pagamento a cobrar.";
 COD_PAYMENT = "Pagamento a cobrar: %s";
 COGWHEEL_GEM = "Engrenagem";

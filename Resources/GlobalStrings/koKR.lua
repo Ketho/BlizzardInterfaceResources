@@ -4314,6 +4314,7 @@ COALESCED_REALM_TOOLTIP = "통합 서버 (*)\n파티, 귓속말";
 COD = "대금 청구";
 COD_AMOUNT = "물품 대금:";
 COD_CONFIRMATION = "이 물건을 받게 되면 아래 비용이 소비됩니다:";
+COD_DISABLED = "대금 청구 기능은 현재 비활성화된 상태입니다.";
 COD_INSUFFICIENT_MONEY = "돈이 부족하여 물품 대금을 지불할 수 없습니다.";
 COD_PAYMENT = "물품 대금: %s";
 COGWHEEL_GEM = "맞물림톱니";

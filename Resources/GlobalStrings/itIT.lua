@@ -4314,6 +4314,7 @@ COALESCED_REALM_TOOLTIP = "Coalesced Realm (*)\nGroup, Whisper";
 COD = "C.O.D.";
 COD_AMOUNT = "Cash on Delivery Amount:";
 COD_CONFIRMATION = "Accepting this item will cost:";
+COD_DISABLED = "Cash on Delivery is currently disabled.";
 COD_INSUFFICIENT_MONEY = "You do not have enough money to pay the C.O.D. charges.";
 COD_PAYMENT = "COD Payment: %s";
 COGWHEEL_GEM = "Cogwheel";

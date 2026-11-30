@@ -4314,6 +4314,7 @@ COALESCED_REALM_TOOLTIP = "Royaume amalgamé (*)\nGroupe, Chuchoter";
 COD = "C.R.";
 COD_AMOUNT = "Montant contre rembousement :";
 COD_CONFIRMATION = "Accepter cet objet coûtera :";
+COD_DISABLED = "Le contre-remboursement est actuellement désactivé.";
 COD_INSUFFICIENT_MONEY = "Vous n'avez pas assez d'argent pour payer les montant du C.R.";
 COD_PAYMENT = "Paiement C.R. : %s";
 COGWHEEL_GEM = "Roue dentée";

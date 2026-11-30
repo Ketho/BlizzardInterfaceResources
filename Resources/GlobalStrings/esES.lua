@@ -4314,6 +4314,7 @@ COALESCED_REALM_TOOLTIP = "Reino fusionado (*)\nGrupo, susurrar";
 COD = "Contra reembolso";
 COD_AMOUNT = "Dinero que recibes al entregar:";
 COD_CONFIRMATION = "Aceptar este objeto costará:";
+COD_DISABLED = "El pago contra reembolso está desactivado.";
 COD_INSUFFICIENT_MONEY = "No tienes suficiente dinero para pagar el importe contra reembolso.";
 COD_PAYMENT = "Pago contra reembolso: %s";
 COGWHEEL_GEM = "Engranaje";
