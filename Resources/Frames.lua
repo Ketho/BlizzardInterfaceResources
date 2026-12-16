@@ -402,6 +402,7 @@ local LoadOnDemand = {
 	"ArchaeologyFrame",
 	"ArtifactFrame",
 	"ArtifactFrameUnderlay",
+	"AuctionHouseBidderTooltip",
 	"AuctionHouseFrame",
 	"AuctionHouseMultisellProgressFrame",
 	"AzeriteEmpoweredItemUI",

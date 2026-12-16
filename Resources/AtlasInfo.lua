@@ -273,21 +273,6 @@ local AtlasInfo = {
 		["UI-Journeys-PvP-Button-Pressed"] = {374, 164, 0.0009765625, 0.3662109375, 0.326171875, 0.646484375, false, false},
 		["UI-Journeys-PvP-Button"] = {374, 164, 0.0009765625, 0.3662109375, 0.650390625, 0.970703125, false, false},
 	},
-	["8549857"] = { -- 8549857
-		["housing-showcase-left-bg01"] = {526, 962, 0.00048828125, 0.25732421875, 0.00048828125, 0.47021484375, false, false},
-		["housing-showcase-left-bg02"] = {526, 962, 0.00048828125, 0.25732421875, 0.47119140625, 0.94091796875, false, false},
-		["housing-showcase-left-bg03"] = {526, 962, 0.25830078125, 0.51513671875, 0.00048828125, 0.47021484375, false, false},
-		["housing-showcase-left-bg04"] = {526, 962, 0.25830078125, 0.51513671875, 0.47119140625, 0.94091796875, false, false},
-		["housing-showcase-left-bg05"] = {526, 962, 0.51611328125, 0.77294921875, 0.00048828125, 0.47021484375, false, false},
-		["housing-showcase-left-bg06"] = {526, 962, 0.51611328125, 0.77294921875, 0.47119140625, 0.94091796875, false, false},
-	},
-	["8617086"] = { -- 8617086
-		["UI-Frame-Titan-Dark-Background"] = {256, 256, 0.0, 1.0, 0.0, 1.0, true, true},
-	},
-	["8640601"] = { -- 8640601
-		["delve-entrance-background-coreway-descent"] = {584, 384, 0.0009765625, 0.5712890625, 0.0009765625, 0.3759765625, false, false},
-		["delve-entrance-background-letting-chamber"] = {584, 384, 0.0009765625, 0.5712890625, 0.3779296875, 0.7529296875, false, false},
-	},
 	["interface/ garrison/dragonflightlandingpage"] = { -- 4723680
 		["dragonflight-landingpage-talentbutton-hover"] = {400, 476, 0.00048828125, 0.19580078125, 0.4677734375, 0.9326171875, false, false},
 		["dragonflight-landingpage-talentbutton"] = {400, 476, 0.00048828125, 0.19580078125, 0.0009765625, 0.4658203125, false, false},
@@ -4996,6 +4981,10 @@ local AtlasInfo = {
 		["delve-entrance-background-ulatek01"] = {584, 384, 0.00048828125, 0.28564453125, 0.3779296875, 0.7529296875, false, false},
 		["Delve-entrance-background-Lairs"] = {584, 384, 0.57275390625, 0.85791015625, 0.0009765625, 0.3759765625, false, false},
 	},
+	["interface/delves/122delvesentrancebackgrounds"] = { -- 8640601
+		["delve-entrance-background-coreway-descent"] = {584, 384, 0.0009765625, 0.5712890625, 0.0009765625, 0.3759765625, false, false},
+		["delve-entrance-background-letting-chamber"] = {584, 384, 0.0009765625, 0.5712890625, 0.3779296875, 0.7529296875, false, false},
+	},
 	["interface/delves/delvesbountifulanimation"] = { -- 5912346
 		["bountiful-dark-circle"] = {48, 48, 0.9267578125, 0.9736328125, 0.0625, 0.109375, false, false},
 		["bountiful-glow-rays-mask"] = {76, 105, 0.0009765625, 0.0751953125, 0.6513671875, 0.75390625, false, false},
@@ -5885,6 +5874,9 @@ local AtlasInfo = {
 	},
 	["interface/framegeneral/uiframethewarwithinbackground"] = { -- 5874260
 		["ui-frame-thewarwithin-backgroundtile"] = {256, 256, 0.0, 1.0, 0.0, 1.0, true, true},
+	},
+	["interface/framegeneral/uiframetitandarkbackground"] = { -- 8617086
+		["UI-Frame-Titan-Dark-Background"] = {256, 256, 0.0, 1.0, 0.0, 1.0, true, true},
 	},
 	["interface/framegeneral/uiframeventhyr"] = { -- 3634714
 		["UI-Frame-Venthyr-TitleLeft"] = {202, 85, 0.234375, 0.431640625, 0.1484375, 0.2314453125, false, false},
@@ -11317,6 +11309,14 @@ local AtlasInfo = {
 		["housing-showcase-list-flag-heart"] = {48, 48, 0.02490234375, 0.04833984375, 0.9423828125, 0.9892578125, false, false},
 		["housing-showcase-list-upvote-default"] = {74, 60, 0.82275390625, 0.85888671875, 0.0009765625, 0.0595703125, false, false},
 		["housing-showcase-list-upvote-hover"] = {74, 60, 0.82275390625, 0.85888671875, 0.0615234375, 0.1201171875, false, false},
+	},
+	["interface/housing/housingshowcasepanelleftbackgrounds2x"] = { -- 8549857
+		["housing-showcase-left-bg01"] = {526, 962, 0.00048828125, 0.25732421875, 0.00048828125, 0.47021484375, false, false},
+		["housing-showcase-left-bg02"] = {526, 962, 0.00048828125, 0.25732421875, 0.47119140625, 0.94091796875, false, false},
+		["housing-showcase-left-bg03"] = {526, 962, 0.25830078125, 0.51513671875, 0.00048828125, 0.47021484375, false, false},
+		["housing-showcase-left-bg04"] = {526, 962, 0.25830078125, 0.51513671875, 0.47119140625, 0.94091796875, false, false},
+		["housing-showcase-left-bg05"] = {526, 962, 0.51611328125, 0.77294921875, 0.00048828125, 0.47021484375, false, false},
+		["housing-showcase-left-bg06"] = {526, 962, 0.51611328125, 0.77294921875, 0.47119140625, 0.94091796875, false, false},
 	},
 	["interface/housing/housingsimplepanel"] = { -- 7428047
 		["housing-basic-container-woodheader"] = {191, 32, 0.00390625, 0.75, 0.00390625, 0.12890625, false, false},
