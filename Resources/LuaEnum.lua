@@ -394,6 +394,8 @@ Enum = {
 		FavoritesMaxed = 24,
 		ItemNotAvailable = 25,
 		ItemBoundToAccountUntilEquip = 26,
+		SelfFound = 27,
+		NotAuctionable = 28,
 	},
 	AuctionHouseExtraColumn = {
 		None = 0,
@@ -1192,8 +1194,7 @@ Enum = {
 		PublicParty = 3,
 		Communities = 4,
 		DiscordParty = 5,
-		DiscordGuild = 6,
-		DiscordSolo = 7,
+		DiscordSolo = 6,
 	},
 	ChatToxityFilterOptOut = {
 		FilterAll = 0,
@@ -2805,7 +2806,7 @@ Enum = {
 		FrameHeight = 4,
 		Padding = 5,
 		Transparency = 6,
-		ObsoleteReuse1 = 7,
+		ObsoleteDeprecated = 7,
 		ShowSpecIcon = 8,
 		ShowClassColor = 9,
 		BarHeight = 10,
@@ -2971,6 +2972,7 @@ Enum = {
 		LossOfControl = 28,
 		SwingTimer = 29,
 		GamepadMainActionBar = 30,
+		GamepadInfoHud = 31,
 	},
 	EditModeTimerBarsSetting = {
 		Size = 0,
@@ -3329,6 +3331,7 @@ Enum = {
 		FPathingDoor = 42,
 		FWorldStateListenerData = 43,
 		FMapObject = 44,
+		RemoteMirrorState = 45,
 		TagItem = 200,
 		TagContainer = 201,
 		TagAzeriteEmpoweredItem = 202,
@@ -3415,6 +3418,8 @@ Enum = {
 		RunesOfPower = 49,
 		HousingPetBeds = 50,
 		Reserved1 = 51,
+		Reserved2 = 52,
+		Reserved3 = 53,
 	},
 	GameMode = {
 		Standard = 1,
@@ -3545,7 +3550,7 @@ Enum = {
 		MailGameRule = 132,
 		ForcedMultiActionBarSetting = 133,
 		HideAllMultiActionBars = 135,
-		TimerunningAllowed = 137,
+		TimerunningSeason = 137,
 		MaxCharactersPerContentSet = 139,
 		MinUndeleteLevelRequired = 140,
 		DoesNotCountTowardAccountCharacterMax = 142,
@@ -3599,6 +3604,15 @@ Enum = {
 		WeaponSwapIgnoresCombatSwapCd = 252,
 		PreventUnlootableItemsFromDropping = 253,
 		RequirePvPFlagForPvPKillCredit = 255,
+		AIGroupLeashesTogether = 259,
+		ForceCloseQuestChestsAfterTimeout = 262,
+		PetScalingUseCreatureStatIfNoScalingRecord = 265,
+		SendOverflowMailForOverworldDrops = 267,
+		SandboxHealScalingDisabled = 271,
+		DisallowPossesedHunterPetsFromGivingRewards = 275,
+		SeamlessTransferTypeOnPartyJoin = 276,
+		SeamlessTransferTypeOnPartyLeave = 277,
+		AllowCorpsesToEnterInstances = 280,
 	},
 	GameRuleFlags = {
 		None = 0x0,
@@ -4922,6 +4936,12 @@ Enum = {
 		BonusRoll_3 = 189,
 		BonusRoll_4 = 190,
 		BonusRoll_5 = 191,
+		UpdgradeAdventurer = 192,
+		BoeUncommon = 193,
+		BoeRare = 194,
+		BoeEpic = 195,
+		Placeholder_12_2 = 196,
+		Placeholder_12_2_2 = 197,
 	},
 	ItemDiscoverySource = {
 		Unknown = -1,
@@ -5233,7 +5253,7 @@ Enum = {
 		WeaponsubclassRighthandRanged = 0x20,
 		ItemsubclassQuivernotrequired = 0x40,
 		WeaponsubclassRanged = 0x80,
-		WeaponsubclassDeprecatedReuseMe = 0x100,
+		WeaponsubclassRangednoattackpowerDeprecated = 0x100,
 		ItemsubclassUsesInvtype = 0x200,
 		ArmorsubclassLfgscalingarmor = 0x400,
 	},
@@ -5440,6 +5460,11 @@ Enum = {
 	LeavePartyConfirmReason = {
 		QuestSync = 0,
 		RestrictedChallengeMode = 1,
+	},
+	LegacyRewardFlags = {
+		Milestone = 0x1,
+		Capstone = 0x2,
+		Hidden = 0x4,
 	},
 	LgVendorPurchaseSettlementState = {
 		Settled = 0,
@@ -6253,10 +6278,10 @@ Enum = {
 	},
 	PlayerCurrencyFlagsDbFlags = {
 		IgnoreMaxQtyOnload = 0x1,
-		Reuse1 = 0x2,
+		Deprecated1 = 0x2,
 		InBackpack = 0x4,
 		UnusedInUI = 0x8,
-		Reuse2 = 0x10,
+		Deprecated2 = 0x10,
 	},
 	PlayerDataElementAccountFlags = {
 		Log = 0x1,
@@ -6445,6 +6470,18 @@ Enum = {
 	ProceduralSpawnVolumeChunkFlags = {
 		None = 0x0,
 		AllSubChunksSet = 0x1,
+	},
+	ProductHiddenReason = {
+		NotHidden = 0,
+		HidePartiallyOwned = 1,
+		HideFullyOwned = 2,
+		HideAlways = 3,
+		RequiresRelatedProduct = 4,
+	},
+	ProductPriceFilterReason = {
+		Unfiltered = 0,
+		UnsupportedCurrency = 1,
+		NoPrice = 2,
 	},
 	ProfTraitPerkNodeFlags = {
 		UnlocksSubpath = 0x1,
@@ -8684,6 +8721,7 @@ Enum = {
 		ScenarioHeaderDelves = 29,
 		ButtonHeader = 30,
 		PreyHuntProgress = 31,
+		Reserved1 = 32,
 	},
 	UnitAuraSortDirection = {
 		Normal = 0,
@@ -8723,6 +8761,7 @@ Enum = {
 	UnitMaximumHealthMode = {
 		Default = 0,
 		WithAbsorbs = 1,
+		ExpandToFitAbsorbs = 2,
 	},
 	UnitMirrorPetFlags = {
 		Renameable = 0x1,
@@ -9146,6 +9185,7 @@ Enum = {
 		Ten = 0,
 		TwentyFive = 1,
 		Forty = 2,
+		Twenty = 3,
 	},
 	VignetteObjectiveType = {
 		None = 0,
@@ -9772,6 +9812,9 @@ Constants = {
 		LEGACY_DEFAULT_CATEGORY_WARLOCK = 15584,
 		LEGACY_DEFAULT_CATEGORY_WARRIOR = 15585,
 		LEGACY_POINTS_TRAIT_CURRENCY_ID = 4225,
+		LEGACY_REWARD_GLOBAL_COLOR_ID = 296,
+		LEGACY_REWARD_MAX_LEGACY_POINTS = 90,
+		LEGACY_REWARD_TEXTURE_KIT_ID = 5578,
 		LEGACY_REWARD_TRACK_FACTION_ID = 2802,
 		LEGACY_TREE_ADVENTURE_ID = 1188,
 		LEGACY_TREE_ADVENTURE_TALENTED_NODE_ID = 110298,

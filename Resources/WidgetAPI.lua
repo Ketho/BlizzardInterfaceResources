@@ -135,6 +135,7 @@ local WidgetAPI = {
 			"SetWidth",
 			"ShouldButtonPassThrough",
 			"Show",
+			"Signal",
 			"StopAnimating",
 		},
 	},
@@ -1303,7 +1304,6 @@ local WidgetAPI = {
 			"SetUsingSoftCursor",
 			"SetZoom",
 			"UpdateBlips",
-			"UpdateMouseoverAtPoint",
 		},
 	},
 	MovieFrame = {

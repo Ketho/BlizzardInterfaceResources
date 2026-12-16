@@ -157,6 +157,7 @@ local Frames = {
 	"GamepadGroupTargetingFrame",
 	"GamepadHudMode",
 	"GamepadIconIntroTracker",
+	"GamepadInfoHUD",
 	"GamepadItemPickupCursor",
 	"GamepadMainActionBarFrame",
 	"GamepadPersistentInputLegend",
@@ -165,6 +166,7 @@ local Frames = {
 	"GamepadRadial",
 	"GamepadReticle",
 	"GamepadScrollBarHint",
+	"GamepadShardTransferFrame",
 	"GamepadSpellFlyout",
 	"GarrisonFollowerAbilityTooltip",
 	"GarrisonFollowerAbilityWithoutCountersTooltip",
@@ -381,7 +383,6 @@ local Frames = {
 	"WorldQuestObjectiveTracker",
 	"ZoneAbilityFrame",
 	"ZoneTextFrame",
-	"inputBindingAxisListener",
 }
 
 local LoadOnDemand = {
@@ -457,6 +458,8 @@ local LoadOnDemand = {
 	"KioskModeTimer",
 	"LFGBrowseSearchEntryTooltip",
 	"LFGParentFrame",
+	"LegacyChallengeObjectives",
+	"LegacySystemFrame",
 	"MacroFrame",
 	"MatchCelebrationPartyPoseFrame",
 	"MovePadFrame",
