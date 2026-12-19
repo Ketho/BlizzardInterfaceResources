@@ -77,6 +77,7 @@ Enum = {
 		InPetCombat = 0x2,
 		AccountUpgradeComplete = 0x4,
 		TokenEligCheckComplete = 0x8,
+		TemporaryItemsReconciled = 0x10,
 	},
 	AccountStateLoadedFlags = {
 		LoadedNone = "0x0000000000000000",
@@ -5104,6 +5105,7 @@ Enum = {
 		CurrencyWalletQuantity = 62,
 		CurrencyWalletVersion = 63,
 		RedirectedBaseStats = 64,
+		CurrencyWalletQuantityHigh = 65,
 	},
 	ItemProfessionSubclass = {
 		Blacksmithing = 0,
@@ -6433,6 +6435,8 @@ Enum = {
 		Happiness = 27,
 		ShadowOrbs = 28,
 		RuneChromatic = 29,
+		ReservedFuturePatch_1 = 30,
+		ReservedFuturePatch_2 = 31,
 	},
 	PowerTypeSign = {
 		None = -1,
@@ -9657,7 +9661,6 @@ Constants = {
 		CURRENCY_ID_PERKS_PROGRAM_DISPLAY_INFO = 2032,
 		CURRENCY_ID_RENOWN = 1822,
 		CURRENCY_ID_RENOWN_KYRIAN = 1829,
-		CURRENCY_ID_RENOWN_LEGACY = 3485,
 		CURRENCY_ID_RENOWN_NECROLORD = 1832,
 		CURRENCY_ID_RENOWN_NIGHT_FAE = 1831,
 		CURRENCY_ID_RENOWN_PVP_RANK = 3473,
